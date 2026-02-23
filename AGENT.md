@@ -1,0 +1,2 @@
+# Important Notes
+- the default package manager / command runner in this repo is `bun`
